@@ -18,7 +18,7 @@ pip install pdfplumber
 
 ## Usage
 
-1. Open the notebook (`pdf_to_json.ipynb`) in Jupyter Notebook or JupyterLab.
+1. Open the notebook (`pdf_parser.ipynb`) in Jupyter Notebook or JupyterLab.
 2. Update the `pdf_path` variable in the first cell to the path of your PDF.
 3. Run all cells.  
 4. After execution, generated JSON (`output.json`) and any extracted images (in the `extracted_images` folder) will appear in your current directory.
